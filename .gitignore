@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Data and Logs
+*.pdf
+*.txt
+*.swp
+CONTEXT.md
+!README.md
+
+# Debug output
+debug_lines/
