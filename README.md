@@ -1,4 +1,4 @@
-# Gemini Journal Scan OCR
+# Journal Scan OCR
 
 This project provides tools to convert handwritten journal PDFs into text using local AI models. It runs entirely on your machine (CPU-optimized) using `TrOCR` for recognition and `Llama-3` for correction.
 
